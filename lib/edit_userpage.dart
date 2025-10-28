@@ -107,7 +107,7 @@ class _EditUserPageState extends State<EditUserPage> {
                 },
               ),
               const SizedBox(height: 16),
-              // Field Pekerjaan tersebut 
+              // Field Pekerjaan di bagian user
               TextFormField(
                 controller: _jobController,
                 decoration: InputDecoration(
@@ -123,7 +123,7 @@ class _EditUserPageState extends State<EditUserPage> {
                 },
               ),
               const SizedBox(height: 24),
-              // Tombol Update bagian user
+              // Tombol Update di bagian user
               _isLoading
                   ? const Center(child: CircularProgressIndicator())
                   : ElevatedButton(
